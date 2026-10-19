@@ -1,0 +1,172 @@
+{
+  "fecha": "2026-10-16T15:31:16",
+  "listado": "PRODUCTOS CATALOGO NUEVO 2.xlsx",
+  "articulos": 108,
+  "personalizados": 1,
+  "agregados": [
+    "1159",
+    "1261",
+    "2587",
+    "2911",
+    "3039",
+    "3123",
+    "3158",
+    "3914",
+    "5207"
+  ],
+  "retirados": [
+    "100204",
+    "100191"
+  ],
+  "reemplazo_personalizado": "4177 representado por la página personalizada, según indicación del cliente",
+  "precios_existentes": "Conservados, incluido WindoMatic (122) a $52.000 y secavidrios (10999) a $9.500.",
+  "observaciones": [
+    "El cono 2587 tiene sufijo disc. en la web y el listado; la ficha consultada muestra En stock. No se presupone disponibilidad futura."
+  ],
+  "fuentes": [
+    {
+      "sku": "3914",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-desod-pot-5l-cherry-3914",
+      "nombre_web": "Zelnova Desod.Pot.5L.cherry",
+      "sku_web": "3914",
+      "precio": 12500.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/3/9/3914_3914_0_2026-08-26_00_00_03.jpeg",
+      "imagen_local": "imagenes/3914.jpg",
+      "dimensiones": [
+        1100,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "2911",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-autobrillo-5l-negro-2911",
+      "nombre_web": "Zelnova Autobrillo 5L.negro",
+      "sku_web": "2911",
+      "precio": 24000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/2/9/2911_2911_0_2026-09-26_16_00_04.jpeg",
+      "imagen_local": "imagenes/2911.jpg",
+      "dimensiones": [
+        1100,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "1159",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/shampoo-manos-5l-newclean-1159",
+      "nombre_web": "Shampoo Manos 5L-NewClean",
+      "sku_web": "1159",
+      "precio": 12000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/1/1/1159_1159_0_2026-09-26_16_00_04.jpeg",
+      "imagen_local": "imagenes/1159.jpg",
+      "dimensiones": [
+        697,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "3039",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-curador-5l-incoloro-3039",
+      "nombre_web": "Remocer-Zelnova Curador 5L.incoloro",
+      "sku_web": "3039",
+      "precio": 29000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/3/0/3039_3039_0_2025-11-28_20_00_04.jpeg",
+      "imagen_local": "imagenes/3039.jpg",
+      "dimensiones": [
+        1100,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "3123",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-curador-5l-negro-3123",
+      "nombre_web": "Zelnova Curador 5L.negro",
+      "sku_web": "3123",
+      "precio": 35000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/3/1/3123_3123_0_2025-11-11_11_12_17.jpeg",
+      "imagen_local": "imagenes/3123.jpg",
+      "dimensiones": [
+        500,
+        500
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "5207",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/newclean-limp-cremoso5l-5207",
+      "nombre_web": "NewClean Limp.Cremoso 5L.",
+      "sku_web": "5207",
+      "precio": 15000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/5/2/5207_5207_0_2026-04-16_16_00_05.jpeg",
+      "imagen_local": "imagenes/5207.jpg",
+      "dimensiones": [
+        1100,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "1261",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/lampazo-barredor-algodon-100cto-royco-1261",
+      "nombre_web": "Lampazo barredor algodon 100Cto-royco15cmprofesional",
+      "sku_web": "1261",
+      "precio": 36000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/1/2/1261_1261_0_2026-05-20_20_00_04.jpeg",
+      "imagen_local": "imagenes/1261.jpg",
+      "dimensiones": [
+        1100,
+        480
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "2587",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/cono-vial-naranja-busgran-2587",
+      "nombre_web": "Cono Vial naranja-Busgran-disc.",
+      "sku_web": "2587",
+      "precio": 18000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/2/5/2587_2587_0_2025-11-11_11_12_17.jpeg",
+      "imagen_local": "imagenes/2587.jpg",
+      "dimensiones": [
+        550,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    },
+    {
+      "sku": "3158",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/carro-mini-20l-c-prensa-m-3158",
+      "nombre_web": "Carro Mini 20L.c-prensa-make",
+      "sku_web": "3158",
+      "precio": 100000.0,
+      "imagen_web": "https://www.elpalaciodelalimpieza.com.ar/media/catalog/product/3/1/3158_3158_0_2025-11-11_11_12_17.jpeg",
+      "imagen_local": "imagenes/3158.jpg",
+      "dimensiones": [
+        1100,
+        1100
+      ],
+      "estado_web": "En stock",
+      "verificacion_http": 200,
+      "descripcion": "Redactada a partir del nombre y la foto oficiales; la ficha no publica descripción textual."
+    }
+  ]
+}

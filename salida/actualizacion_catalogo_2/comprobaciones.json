@@ -1,0 +1,15 @@
+{
+  "articulos": 108,
+  "personalizados": 1,
+  "paginas_digital": 20,
+  "paginas_impresion": 20,
+  "articulos_agregados": 9,
+  "articulos_retirados": 2,
+  "datos_existentes_conservados": true,
+  "orden_verificado_con_listado": true,
+  "fotos_validas": 109,
+  "fichas_web_de_productos_en_pdf": 105,
+  "enlaces_impresion": 0,
+  "condiciones_personalizados": true,
+  "pruebas": "python -m unittest -v"
+}

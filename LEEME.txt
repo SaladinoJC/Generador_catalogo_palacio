@@ -20,10 +20,11 @@ CATÁLOGO AUTOMÁTICO - PALACIO DE LA LIMPIEZA
    - Tipo: "Personalizado" reserva una página propia, sin SKU ni precio fijo, con la descripción completa y un botón para cotizar por WhatsApp.
 
    El PDF respeta el orden de las filas de esta planilla.
-   La selección actual corresponde a PRODUCTOS CATALOGO NUEVO.xlsx: 101 artículos
-   y el felpudo personalizado en la posición 102, según lo indicado por el cliente.
-   En la posición 67, el SKU corregido es 10999: Secavidrios Aluminio 35 Gris-Royco.
-   Ambos catálogos publican 101 artículos y el felpudo personalizado al final.
+   La selección actual corresponde a PRODUCTOS CATALOGO NUEVO 2.xlsx: 108 artículos
+   y el felpudo personalizado en la posición 109, según lo indicado por el cliente.
+   El SKU 4177 del listado representa la página de personalizados; no se publica aparte.
+   En la posición 73, el SKU es 10999: Secavidrios Aluminio 35 Gris-Royco.
+   Ambos catálogos publican 108 artículos y el felpudo personalizado al final.
    El listado original se conserva como referencia; para editar precios, textos,
    enlaces o el orden del PDF se usa catalogo_productos.xlsx.
 
@@ -36,7 +37,11 @@ CATÁLOGO AUTOMÁTICO - PALACIO DE LA LIMPIEZA
    nuevos se usó el precio verificado en Palacio. El precio de WindoMatic es
    $52.000, informado por el cliente. El secavidrios SKU 10999 tiene precio de
    $9.500, verificado en la web de Palacio.
-   El detalle de fuentes y enlaces está en salida/actualizacion_catalogo/productos_actualizados.json.
+   Se agregaron nueve artículos con sus fotos, enlaces y precios verificados en
+   Palacio; se retiraron los SKU 100204 y 100191 y se aplicó el nuevo orden.
+   El detalle de fuentes y enlaces está en salida/actualizacion_catalogo_2/fuentes_web.json
+   y salida/actualizacion_catalogo_2/productos_actualizados.json. Las copias de la
+   planilla y de ambos PDF anteriores se conservaron en esa misma carpeta.
 
 3. Para generar el catálogo:
    - Haz doble clic en ejecutar_catalogo.bat (se abrirá automáticamente al terminar).

@@ -19,14 +19,16 @@ import sincronizar_fotos as fotos
 
 class CatalogoFinalTests(unittest.TestCase):
     def test_seleccion_y_orden_del_listado_con_personalizado_al_final(self):
-        wb = load_workbook(catalogo.BASE / "PRODUCTOS CATALOGO NUEVO.xlsx", data_only=True)
+        wb = load_workbook(catalogo.BASE / "PRODUCTOS CATALOGO NUEVO 2.xlsx", data_only=True)
         listado = [r for r in wb.worksheets[0].values if isinstance(r[1], int)]
         wb.close()
         productos = catalogo.load_products()
-        self.assertEqual(len(productos), 102)
-        # El listado original puede estar abierto en Excel: se aplica la corrección del cliente.
-        self.assertEqual([p["sku"] for p in productos[:-1]], ["10999" if str(r[2]) == "1099" else str(r[2]) for r in listado[:-1]])
-        secavidrios = productos[66]
+        self.assertEqual(len(productos), 109)
+        # El SKU 4177 del listado representa la página de felpudos personalizados.
+        self.assertEqual(listado[-1][2], 4177)
+        self.assertEqual([p["sku"] for p in productos[:-1]], [str(r[2]) for r in listado[:-1]])
+        self.assertTrue({"100204", "100191", "4177"}.isdisjoint(p["sku"] for p in productos))
+        secavidrios = productos[72]
         self.assertEqual(secavidrios["sku"], "10999")
         self.assertIn("Secavidrios", secavidrios["name"])
         self.assertEqual(secavidrios["price"], 9500)

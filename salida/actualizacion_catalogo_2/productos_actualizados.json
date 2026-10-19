@@ -1,0 +1,1082 @@
+[
+  {
+    "orden": 1,
+    "sku": "5000",
+    "nombre_listado": "Lavandina 5L-Palacio",
+    "producto": "Lavandina 5 litros Palacio",
+    "precio": 4300,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5000.png",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/lavandina-5l-palacio-5000"
+  },
+  {
+    "orden": 2,
+    "sku": "5002",
+    "nombre_listado": "Desodorante 5L-lavanda+",
+    "producto": "Desodorante 5 litros Palacio",
+    "precio": 4000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5002.png",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/desodorante-piso-5l-lavanda-5002"
+  },
+  {
+    "orden": 3,
+    "sku": "5001",
+    "nombre_listado": "Detergente Super 5L.",
+    "producto": "Detergente 5 litros Palacio",
+    "precio": 10000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5001.png",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/detergente-super-5l-5001"
+  },
+  {
+    "orden": 4,
+    "sku": "5459",
+    "nombre_listado": "Jabón Líq.Ropa 5L-Palacio",
+    "producto": "Jabón líquido para ropa 5 litros Palacio",
+    "precio": 9000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5459.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/jabon-liquido-ropa-5l-palacio-5459"
+  },
+  {
+    "orden": 5,
+    "sku": "1044",
+    "nombre_listado": "Suavizante Palacio 5L.",
+    "producto": "Suavizante para ropa 5 litros Palacio",
+    "precio": 7000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1044.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/suavizante-palacio-5l-1044"
+  },
+  {
+    "orden": 6,
+    "sku": "1218",
+    "nombre_listado": "Hipoclorito 100% 5L-Palacio",
+    "producto": "Hipoclorito de sodio 5 litros Palacio",
+    "precio": 9500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1218.png",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/hipoclorito-100-5l-palacio-1218"
+  },
+  {
+    "orden": 7,
+    "sku": "10109",
+    "nombre_listado": "Zelnova Desinf.5L-viricida",
+    "producto": "Zelnova Desinfectante Viricida 5L",
+    "precio": 12000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/10109.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-desinfectante-5l-viricida-10109"
+  },
+  {
+    "orden": 8,
+    "sku": "3914",
+    "nombre_listado": "Zelnova Desod.Pot.5L.cherry",
+    "producto": "Zelnova Desodorante Potenciado Cherry 5L",
+    "precio": 12500,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/3914.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-desod-pot-5l-cherry-3914"
+  },
+  {
+    "orden": 9,
+    "sku": "2910",
+    "nombre_listado": "Zelnova Autob.5L.incoloro",
+    "producto": "Zelnova Cera Autobrillante Incolora 5L",
+    "precio": 20000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2910.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-autobrillo-5l-incoloro-2910"
+  },
+  {
+    "orden": 10,
+    "sku": "2911",
+    "nombre_listado": "Zelnova Autob.5L.negro",
+    "producto": "Zelnova Cera Autobrillante Negra 5L",
+    "precio": 24000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/2911.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-autobrillo-5l-negro-2911"
+  },
+  {
+    "orden": 11,
+    "sku": "3510",
+    "nombre_listado": "Zelnova Quitasarro 5L.",
+    "producto": "Zelnova Quitasarro Desincrustante 5L",
+    "precio": 18000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3510.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-quitasarro-5l-3510"
+  },
+  {
+    "orden": 12,
+    "sku": "2916",
+    "nombre_listado": "Zelnova Vidrios 5L.",
+    "producto": "Zelnova Limpiavidrios 5L",
+    "precio": 9500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2916.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-vidrios-5l-2916"
+  },
+  {
+    "orden": 13,
+    "sku": "1159",
+    "nombre_listado": "Shampoo Manos 5L-NewClean",
+    "producto": "NewClean Shampoo para Manos 5L",
+    "precio": 12000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/1159.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/shampoo-manos-5l-newclean-1159"
+  },
+  {
+    "orden": 14,
+    "sku": "3039",
+    "nombre_listado": "Remocer/Zelnova Curador 5L.incoloro",
+    "producto": "Zelnova Curador Incoloro 5L",
+    "precio": 29000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/3039.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-curador-5l-incoloro-3039"
+  },
+  {
+    "orden": 15,
+    "sku": "3123",
+    "nombre_listado": "Zelnova Curador 5L.negro",
+    "producto": "Zelnova Curador Negro 5L",
+    "precio": 35000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/3123.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-curador-5l-negro-3123"
+  },
+  {
+    "orden": 16,
+    "sku": "5207",
+    "nombre_listado": "NewClean Limp.Crema 5L.",
+    "producto": "NewClean Limpiador Cremoso 5L",
+    "precio": 15000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/5207.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/newclean-limp-cremoso5l-5207"
+  },
+  {
+    "orden": 17,
+    "sku": "2907",
+    "nombre_listado": "Zelnova Remocer 5L.limp.desengrasante total",
+    "producto": "Zelnova Remocer Desengrasante 5L",
+    "precio": 14000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2907.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-remocer-5l-2907"
+  },
+  {
+    "orden": 18,
+    "sku": "2913",
+    "nombre_listado": "Remocer/Zelnova Acond.piso 5L.(t/Echo)",
+    "producto": "Zelnova Acondicionador de Pisos 5L",
+    "precio": 18000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2913.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/zelnova-acondicionador-piso-5l-2913"
+  },
+  {
+    "orden": 19,
+    "sku": "4815",
+    "nombre_listado": "Campanita Rollox3-classic(50p)",
+    "producto": "Campanita Rollo Cocina Classic x3",
+    "precio": 2000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4815.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/campanita-rollox3-classic-50p-promo-4815"
+  },
+  {
+    "orden": 20,
+    "sku": "2800",
+    "nombre_listado": "Campanita Rollo 200paños x1(practirollo)promo",
+    "producto": "Campanita Practirollo 200 Paños",
+    "precio": 1800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2800.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/campanita-rollo-200pa-os-x1-practirollo-promo-2800"
+  },
+  {
+    "orden": 21,
+    "sku": "4851",
+    "nombre_listado": "P.H.Campanita Soft x4 (30m)promo",
+    "producto": "Campanita Soft Papel Higiénico x4",
+    "precio": 1500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4851.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/papel-higienico-campanita-soft-x4-30m-promo-4851"
+  },
+  {
+    "orden": 22,
+    "sku": "3579",
+    "nombre_listado": "P.H.Campanita Plus 4x30m.",
+    "producto": "Campanita Plus Papel Higiénico x4",
+    "precio": 1800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3579.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/papel-higienico-campanita-plus-4x30m-3579"
+  },
+  {
+    "orden": 23,
+    "sku": "4723",
+    "nombre_listado": "P.H.Campanita d/hoja 30mx4 Ultra-promo",
+    "producto": "Campanita Ultra Doble Hoja x4",
+    "precio": 3000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4723.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/papel-higienico-campanita-d-h-30mx4-ultra-4723"
+  },
+  {
+    "orden": 24,
+    "sku": "4013",
+    "nombre_listado": "Serv.32x30cm.x800 uds.Campanita",
+    "producto": "Campanita Servilletas 32x30cm x800",
+    "precio": 18000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4013.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/servilletas-32x30x1000-campanita-4013"
+  },
+  {
+    "orden": 25,
+    "sku": "6221",
+    "nombre_listado": "Toalla blanca Ecco x2500-18.4x24cm.",
+    "producto": "Toalla Intercalada Blanca Ecco x2500",
+    "precio": 25999,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/6221.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/toalla-blanca-ecco-x2500-18-4x24cm-6221"
+  },
+  {
+    "orden": 26,
+    "sku": "2164",
+    "nombre_listado": "Toalla blanca premium x2500-20x24cm.Campanita",
+    "producto": "Campanita Toalla Intercalada Blanca x2500",
+    "precio": 32000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2164.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/toalla-blanca-premium-x2500-20x24cm-intercaladas-2164"
+  },
+  {
+    "orden": 27,
+    "sku": "3676",
+    "nombre_listado": "Bobina 24cm.x400m.x2 blanca-Eccosoft-d/hoja",
+    "producto": "EccoSoft Bobina Doble Hoja 2x400m",
+    "precio": 38000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3676.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/bobina-24cm-x400m-x2-blanca-eccosoft-doble-hoja-3676"
+  },
+  {
+    "orden": 28,
+    "sku": "100",
+    "nombre_listado": "P.H.8x300m.cono chico-Palacio/High",
+    "producto": "Papel Higiénico Jumbo 8x300m Palacio",
+    "precio": 20000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/100.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/papel-higienico-8x300m-cono-chico-palacio-100"
+  },
+  {
+    "orden": 29,
+    "sku": "10114",
+    "nombre_listado": "Rollo Aluminio Make 5m.",
+    "producto": "Make Rollo de Aluminio 5m",
+    "precio": 1800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/10114.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/rollo-aluminio-make-5m-10114"
+  },
+  {
+    "orden": 30,
+    "sku": "4351",
+    "nombre_listado": "Rollo Film adherente 30m-Make",
+    "producto": "Make Film Adherente 30m",
+    "precio": 2100,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4351.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/rollo-film-adherente-30m-make-4351"
+  },
+  {
+    "orden": 31,
+    "sku": "2444",
+    "nombre_listado": "Ayudin Lav.Original 2L.(25g.)",
+    "producto": "Ayudín Lavandina Común 2 Litros",
+    "precio": 2600,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2444.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/ayudin-lavandina-clasica-2l-35g-2444"
+  },
+  {
+    "orden": 32,
+    "sku": "48",
+    "nombre_listado": "Ayudin Lav.Original 1L.(25g.)-PROMO",
+    "producto": "Ayudín Lavandina Común 1 Litro",
+    "precio": 1250,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/48.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/ayudin-lavandina-original-1l-25g-promo-48"
+  },
+  {
+    "orden": 33,
+    "sku": "4590",
+    "nombre_listado": "BIOKITOL 1L.",
+    "producto": "Biokitol Insecticida Desinfectante 1L",
+    "precio": 14500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4590.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/biokitol-1l-4590"
+  },
+  {
+    "orden": 34,
+    "sku": "4429",
+    "nombre_listado": "Ayudin Lav.Gel 700ml-Original-PROMO",
+    "producto": "Ayudín Lavandina en Gel 700ml",
+    "precio": 3500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4429.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/ayudin-lavandina-gel-700ml-original-4429"
+  },
+  {
+    "orden": 35,
+    "sku": "7605",
+    "nombre_listado": "Bialcohol Fino 70% 5L.Bialcohol",
+    "producto": "Bialcohol Alcohol Fino 70% 5L",
+    "precio": 22000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/7605.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/alcohol-fino-70-5l-bialcohol-7605"
+  },
+  {
+    "orden": 36,
+    "sku": "7601",
+    "nombre_listado": "Bialcohol Fino 96º 5L.",
+    "producto": "Bialcohol Alcohol Fino 96° 5L",
+    "precio": 25000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/7601.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/bialcohol-fino-96-5l-7601"
+  },
+  {
+    "orden": 37,
+    "sku": "602",
+    "nombre_listado": "Raid Aero Azul Mosquitos 360cc.",
+    "producto": "Raid Insecticida Mosquitos Azul",
+    "precio": 8500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/602.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/raid-aero-azul-mosquitos-602"
+  },
+  {
+    "orden": 38,
+    "sku": "611",
+    "nombre_listado": "Off Aero Naranja 165/170cc.",
+    "producto": "Off Repelente de Insectos Naranja",
+    "precio": 6000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/611.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/off-aero-naranja-165-170cc-611"
+  },
+  {
+    "orden": 39,
+    "sku": "424",
+    "nombre_listado": "Lysoform Aero 360/380-Original",
+    "producto": "Lysoform Aero",
+    "precio": 4800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/424.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/lysoform-aero-360-380-original-424"
+  },
+  {
+    "orden": 40,
+    "sku": "158",
+    "nombre_listado": "Blem Aero 360-Marrón",
+    "producto": "Blem Lustramuebles Aero",
+    "precio": 6200,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/158.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/blem-aero-360-marron-158"
+  },
+  {
+    "orden": 41,
+    "sku": "103",
+    "nombre_listado": "Mr Musculo L.Horno Aero 360cc",
+    "producto": "Mr Músculo Limpia Horno Aerosol",
+    "precio": 9500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/103.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/mister-musculo-horno-aero-400cc-103"
+  },
+  {
+    "orden": 42,
+    "sku": "3314",
+    "nombre_listado": "Make Aromatiz-Rosas",
+    "producto": "Make Aromatizante Rosas",
+    "precio": 4800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3314.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/make-aromatizante-aero-rosas-3314"
+  },
+  {
+    "orden": 43,
+    "sku": "3329",
+    "nombre_listado": "Cif Deterg.5L-Neutro",
+    "producto": "Cif Detergente Neutro Institucional 5L",
+    "precio": 27000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3329.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cif-detergente-5l-neutro-3329"
+  },
+  {
+    "orden": 44,
+    "sku": "5176",
+    "nombre_listado": "Cif Vidrios 5L.",
+    "producto": "Cif Vidrios Institucional 5L",
+    "precio": 20000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5176.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cif-vidrios-5l-5176"
+  },
+  {
+    "orden": 45,
+    "sku": "1130",
+    "nombre_listado": "8M 5L.Express-Incoloro",
+    "producto": "8M Cera Líquida Express Incolora 5L",
+    "precio": 35000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1130.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/8m-5l-express-incoloro-1130"
+  },
+  {
+    "orden": 46,
+    "sku": "100147",
+    "nombre_listado": "Cif Crema 2L.(3K)",
+    "producto": "Cif Crema Limpiador Multiuso 2L",
+    "precio": 16500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/100147.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cif-crema-2l-3k-100147"
+  },
+  {
+    "orden": 47,
+    "sku": "5010",
+    "nombre_listado": "1/2 Naranja Paño Mult.x3-38x40(amarillo)",
+    "producto": "Media Naranja Paños Multiuso x3",
+    "precio": 2800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5010.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/media-naranja-pa-o-mult-x3-38x40-5010"
+  },
+  {
+    "orden": 48,
+    "sku": "10090",
+    "nombre_listado": "Franela Clásica 1/2 Naranja",
+    "producto": "Franela Clásica Media Naranja",
+    "precio": 2900,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/10090.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/franela-clasica-media-naranja-10090"
+  },
+  {
+    "orden": 49,
+    "sku": "538",
+    "nombre_listado": "Mortimer Cuadriculada esponja",
+    "producto": "Mortimer Esponja Cuadriculada",
+    "precio": 1500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/538.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/mortimer-cuadriculada-clasica-538"
+  },
+  {
+    "orden": 50,
+    "sku": "1561",
+    "nombre_listado": "Mortimer Esp.Doble Cara",
+    "producto": "Mortimer Esponja Doble Cara",
+    "precio": 2600,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1561.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/mortimer-esp-doble-cara-1561"
+  },
+  {
+    "orden": 51,
+    "sku": "5487",
+    "nombre_listado": "Make Esp.Inoxidable 50g.",
+    "producto": "Make Esponja de Acero Inoxidable 50g",
+    "precio": 1500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5487.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/make-esponja-inoxidable-50g-5487"
+  },
+  {
+    "orden": 52,
+    "sku": "524",
+    "nombre_listado": "Virulana Rollitos x10-70g.",
+    "producto": "Virulana Rollitos Lana de Acero x10",
+    "precio": 2300,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/524.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/virulana-rollitos-x10-70g-524"
+  },
+  {
+    "orden": 53,
+    "sku": "55",
+    "nombre_listado": "Make Guante Soft-Mediano",
+    "producto": "Make Guantes de Látex Soft Mediano",
+    "precio": 1650,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/55.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/make-guante-soft-mediano-55"
+  },
+  {
+    "orden": 54,
+    "sku": "733",
+    "nombre_listado": "MAPA G.Plisse 7½-8 Med.",
+    "producto": "MAPA Guantes Plissé Talle 7½-8",
+    "precio": 3900,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/733.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/mapa-guantes-plisse-7-8-med-733"
+  },
+  {
+    "orden": 55,
+    "sku": "1434",
+    "nombre_listado": "Pala Aeropuerto Romyl c/escoba",
+    "producto": "Romyl Pala Aeropuerto con Escoba",
+    "precio": 12500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1434.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/pala-aeropuerto-romyl-c-escoba-1434"
+  },
+  {
+    "orden": 56,
+    "sku": "1758",
+    "nombre_listado": "Balde 12L Romyl",
+    "producto": "Balde Plástico 12 Litros Romyl",
+    "precio": 5500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1758.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/balde-12l-romyl-task-1758"
+  },
+  {
+    "orden": 57,
+    "sku": "10098",
+    "nombre_listado": "Clean-tex T.Piso Bco.60x70 Consorcio",
+    "producto": "Clean-tex Trapo de Piso Blanco",
+    "precio": 3000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/10098.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/clean-tex-trapo-de-piso-blanco-60x70-consorcio-10098"
+  },
+  {
+    "orden": 58,
+    "sku": "3747",
+    "nombre_listado": "Balde Oval 14L.c/escurr-Romyl",
+    "producto": "Romyl Balde Oval con Escurridor",
+    "precio": 15000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3747.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/balde-oval-14l-c-escurr-romyl-samantha-3747"
+  },
+  {
+    "orden": 59,
+    "sku": "3775",
+    "nombre_listado": "Trapo Piso Premium 60x56-Palacio-PROMO",
+    "producto": "Palacio Trapo de Piso Premium",
+    "precio": 4500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3775.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/trapo-piso-premium-60x56cm-palacio-3775"
+  },
+  {
+    "orden": 60,
+    "sku": "3750",
+    "nombre_listado": "Rejilla Premium 40x30cm.Palacio-PROMO",
+    "producto": "Palacio Rejilla Premium",
+    "precio": 1800,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3750.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/rejilla-premium-40x30cm-palacio-3750"
+  },
+  {
+    "orden": 61,
+    "sku": "3069",
+    "nombre_listado": "Granby Líq.Ropa 3L.d/p.Rosas",
+    "producto": "Granby Jabón Líquido Rosas Doypack 3L",
+    "precio": 9500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3069.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/granby-liq-ropa-3l-d-p-rosas-3069"
+  },
+  {
+    "orden": 62,
+    "sku": "1660",
+    "nombre_listado": "Ariel 3L.Pouch-Platinum-PROMO",
+    "producto": "Ariel Platinum Jabón Líquido Pouch 3L",
+    "precio": 12000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1660.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/ariel-liq-2-7l-pouch-maxima-limpieza-1660"
+  },
+  {
+    "orden": 63,
+    "sku": "2111",
+    "nombre_listado": "Vivere 3L.Clásico-d/pack",
+    "producto": "Vivere Suavizante Clásico Doypack 3L",
+    "precio": 12000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2111.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/vivere-3l-clasico-d-pack-2111"
+  },
+  {
+    "orden": 64,
+    "sku": "2110",
+    "nombre_listado": "Comfort 3L-classic-d/pack",
+    "producto": "Comfort Suavizante Classic Doypack 3L",
+    "precio": 13500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2110.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/comfort-3l-classic-d-pack-2110"
+  },
+  {
+    "orden": 65,
+    "sku": "112",
+    "nombre_listado": "Bolitas Mingitorio 200g.Segovia",
+    "producto": "Segovia Pastillas para Mingitorio 200g",
+    "precio": 2500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/112.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/bolitas-mingitorio-200g-112"
+  },
+  {
+    "orden": 66,
+    "sku": "2845",
+    "nombre_listado": "Duke Hotel 20g.x240-envuelto",
+    "producto": "Duke Jabón Hotelero Envuelto 20g x240",
+    "precio": 65000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2845.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/duke-hotel-20g-x240-envuelto-2845"
+  },
+  {
+    "orden": 67,
+    "sku": "5400",
+    "nombre_listado": "Suave Sh.5L.crema nutrición(coco/proteína)",
+    "producto": "Suave Shampoo Nutrición Coco 5L",
+    "precio": 23000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5400.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar"
+  },
+  {
+    "orden": 68,
+    "sku": "3807",
+    "nombre_listado": "Suave Acond.5L.crema nutrición(coco/proteína)",
+    "producto": "Suave Acondicionador Nutrición Coco 5L",
+    "precio": 23000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3807.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar"
+  },
+  {
+    "orden": 69,
+    "sku": "1927",
+    "nombre_listado": "Sedal Sh.sachet x24-ceramidas",
+    "producto": "Sedal Shampoo Sachets Ceramidas x24",
+    "precio": 6600,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1927.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/sedal-shampoo-sachet-x24-ceramidas-1927"
+  },
+  {
+    "orden": 70,
+    "sku": "2746",
+    "nombre_listado": "Sedal Acond.sachetx24-ceramidas",
+    "producto": "Sedal Acondicionador Sachets Ceramidas x24",
+    "precio": 6600,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2746.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/sedal-acondicionador-sachetx24-ceramidas-2746"
+  },
+  {
+    "orden": 71,
+    "sku": "5014",
+    "nombre_listado": "BOLSAS 70x100-Negras reforzadas",
+    "producto": "Bolsas Consorcio Negras Reforzadas 70x100",
+    "precio": 190,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5014.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/bolsas-70x100-negras-5014"
+  },
+  {
+    "orden": 72,
+    "sku": "3521",
+    "nombre_listado": "Bolsas 70x100 Verdes",
+    "producto": "Bolsas Consorcio Verdes 70x100cm",
+    "precio": 220,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3521.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/bolsas-70x100-verdes-3521"
+  },
+  {
+    "orden": 73,
+    "sku": "10999",
+    "nombre_listado": "Secav.Aluminio 35 Gris-Royco",
+    "producto": "Royco Secavidrios Aluminio 35cm",
+    "precio": 9500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/10999.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/secavidrios-aluminio-35-gris-royco-10999"
+  },
+  {
+    "orden": 74,
+    "sku": "2641",
+    "nombre_listado": "Secavidr.inox.35-royco",
+    "producto": "Royco Secavidrios Inoxidable 35cm",
+    "precio": 18000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2641.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/secavidrios-inoxidable-25-royco-2641"
+  },
+  {
+    "orden": 75,
+    "sku": "4257",
+    "nombre_listado": "Cabo Ext.Alum.2x2-make(azul)liviano",
+    "producto": "Make Cabo Extensible Aluminio 2x2m",
+    "precio": 45000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4257.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cabo-extensible-aluminio-2x2-make-azul-4257"
+  },
+  {
+    "orden": 76,
+    "sku": "2694",
+    "nombre_listado": "Cabo Ext.Alum.3x1.50m.(negro)prof-R",
+    "producto": "Cabo Extensible Profesional 3x1,50m",
+    "precio": 60000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2694.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cabo-extensible-aluminio-3x1-50m-profes-negro-2694"
+  },
+  {
+    "orden": 77,
+    "sku": "5062",
+    "nombre_listado": "Secavidrios 3en1 +Rociador",
+    "producto": "Secavidrios 3 en 1 con Rociador",
+    "precio": 9900,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5062.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/secavidrios-3en1-rociador-5062"
+  },
+  {
+    "orden": 78,
+    "sku": "3166",
+    "nombre_listado": "Lavador 45c/abras.Completo-Royco",
+    "producto": "Royco Lavador con Abrasivo 45cm",
+    "precio": 17000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3166.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/lavador-45c-abras-completo-royco-3166"
+  },
+  {
+    "orden": 79,
+    "sku": "2634",
+    "nombre_listado": "Andén Barrendero 100-Cariño(madera)",
+    "producto": "Cepillo Barrendero Andén 100cm Cariño",
+    "precio": 26000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2634.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/anden-barrendero-100-cari-o-madera-2634"
+  },
+  {
+    "orden": 80,
+    "sku": "832",
+    "nombre_listado": "Anden Cerda 80cm",
+    "producto": "Cepillo Andén de Cerda 80cm",
+    "precio": 30000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/832.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/anden-cerda-80cm-832"
+  },
+  {
+    "orden": 81,
+    "sku": "1810",
+    "nombre_listado": "Secador Alum.100cm-piso",
+    "producto": "Secador de Piso Aluminio 100cm",
+    "precio": 37500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1810.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/secador-aluminio-100cm-piso-1810"
+  },
+  {
+    "orden": 82,
+    "sku": "1261",
+    "nombre_listado": "Lampazo barr.alg.100Cto-royco(15cm)profesional",
+    "producto": "Royco Lampazo Barredor de Algodón 100 cm",
+    "precio": 36000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/1261.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/lampazo-barredor-algodon-100cto-royco-1261"
+  },
+  {
+    "orden": 83,
+    "sku": "71",
+    "nombre_listado": "Cabo Madera 1.30 C/rosca-Pino",
+    "producto": "Cabo de Madera con Rosca 1.30m",
+    "precio": 2000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/71.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cabo-madera-1-30-c-rosca-71"
+  },
+  {
+    "orden": 84,
+    "sku": "1934",
+    "nombre_listado": "Cabo Madera 1.50m.c/rosca",
+    "producto": "Cabo de Madera Reforzado 1.50m",
+    "precio": 2500,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1934.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cabo-madera-1-50m-natural-1934"
+  },
+  {
+    "orden": 85,
+    "sku": "3910",
+    "nombre_listado": "Vileda Easy Wring Balde",
+    "producto": "Balde Centrífugo Vileda Easy Wring",
+    "precio": 99990,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3910.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/vileda-easy-wring-balde-promo-3910"
+  },
+  {
+    "orden": 86,
+    "sku": "849",
+    "nombre_listado": "Iberia Pronto Turbo Matic Balde Mop",
+    "producto": "Balde Escurridor Turbo Matic Iberia Pronto",
+    "precio": 95000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/849.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/iberia-pronto-turbo-matic-completo-balde-mop-849"
+  },
+  {
+    "orden": 87,
+    "sku": "4195",
+    "nombre_listado": "Señal Piso Mojado Busgran/Rubber",
+    "producto": "Señal de Piso Mojado Tijera Busgran",
+    "precio": 21000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4195.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/se-al-piso-mojado-busgran-rubber-4195"
+  },
+  {
+    "orden": 88,
+    "sku": "5116",
+    "nombre_listado": "Cono Señalador Caution Amarillo-M",
+    "producto": "Cono Señalador Caution Amarillo",
+    "precio": 18000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5116.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cono-se-alador-caution-amarillo-m-disc-5116"
+  },
+  {
+    "orden": 89,
+    "sku": "1226",
+    "nombre_listado": "Balde Mop-Extralimp(centrifugo acero)2mopas",
+    "producto": "Extralimp Balde Mop Centrífugo",
+    "precio": 45000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/1226.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/balde-mop-extralimp-centrifugo-acero-2-mopas-1226"
+  },
+  {
+    "orden": 90,
+    "sku": "122",
+    "nombre_listado": "Iberia Windomatic(limpiavidrios)Todo en uno",
+    "producto": "Iberia WindoMatic Limpiavidrios",
+    "precio": 52000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/122.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar"
+  },
+  {
+    "orden": 91,
+    "sku": "6732",
+    "nombre_listado": "Rec.60L.Ecológico t/vaivén-Kendy Gris(Basura)",
+    "producto": "Kendy Cesto Ecológico Gris 60L",
+    "precio": 80000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/6732.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/recipiente-60l-ecologico-t-vaiven-kendy-promo-6732"
+  },
+  {
+    "orden": 92,
+    "sku": "6733",
+    "nombre_listado": "Rec.60L.Ecológico t/vaivén-Kendy Verde(reciclable)",
+    "producto": "Kendy Cesto Reciclable Verde 60L",
+    "precio": 80000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/6733.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/recipiente-60l-ecologico-t-vaiven-kendy-verde-recicla-6733"
+  },
+  {
+    "orden": 93,
+    "sku": "3778",
+    "nombre_listado": "Contenedor c/ruedas 120L.azul",
+    "producto": "Contenedor con Ruedas Azul 120L",
+    "precio": 200000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3778.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/contenedor-industrial-c-ruedas-120l-azul-3778"
+  },
+  {
+    "orden": 94,
+    "sku": "3783",
+    "nombre_listado": "Contenedor c/ruedas 120L.Negro",
+    "producto": "Contenedor con Ruedas Negro 120L",
+    "precio": 200000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3783.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/contenedor-industrial-c-ruedas-120l-negro-3783"
+  },
+  {
+    "orden": 95,
+    "sku": "3776",
+    "nombre_listado": "Contenedor c/ruedas 120L.Rojo",
+    "producto": "Contenedor con Ruedas Rojo 120L",
+    "precio": 200000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3776.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/contenedor-industrial-c-ruedas-120l-rojo-3776"
+  },
+  {
+    "orden": 96,
+    "sku": "3998",
+    "nombre_listado": "Contenedor c/ruedas 120L.verde",
+    "producto": "Contenedor con Ruedas Verde 120L",
+    "precio": 200000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3998.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/contenedor-industrial-120l-3998"
+  },
+  {
+    "orden": 97,
+    "sku": "2167",
+    "nombre_listado": "Disp.Jabón Liq.plást.tecla-palacio",
+    "producto": "Dispenser Jabón Líquido a Tecla Palacio",
+    "precio": 14000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2167.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/dispenser-jabon-liq-plast-palacio-2167"
+  },
+  {
+    "orden": 98,
+    "sku": "2595",
+    "nombre_listado": "Disp.Jabón Líq.inoxidable",
+    "producto": "Dispenser Jabón Líquido Acero Inoxidable",
+    "precio": 75000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2595.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/dispenser-jabon-liquido-inoxidable-2595"
+  },
+  {
+    "orden": 99,
+    "sku": "5340",
+    "nombre_listado": "Disp.Toalla interc.blanco(1carga)PP",
+    "producto": "Dispenser Toalla Intercalada Blanco PP",
+    "precio": 16000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5340.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/dispenser-toalla-interc-visor-blanco-1carga-5340"
+  },
+  {
+    "orden": 100,
+    "sku": "100104",
+    "nombre_listado": "Disp.Toalla interc.inoxidable",
+    "producto": "Dispenser Toalla Intercalada Acero Inox",
+    "precio": 78000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/100104.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/dispenser-toalla-interc-inoxidable-100104"
+  },
+  {
+    "orden": 101,
+    "sku": "3675",
+    "nombre_listado": "Disp.Hig.Jumbo 600m.Evolution blanco Polipropileno",
+    "producto": "Evolution Dispenser Higiénico Jumbo",
+    "precio": 20000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3675.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/dispenser-higienico-jumbo-600m-evolution-blanco-polipropilen-3675"
+  },
+  {
+    "orden": 102,
+    "sku": "2687",
+    "nombre_listado": "Disp.Acero Inox.Higienico 600m.",
+    "producto": "Dispenser Papel Higiénico Jumbo Acero Inox",
+    "precio": 105000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/2687.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/disp-acero-inox-higienico-600m-2687"
+  },
+  {
+    "orden": 103,
+    "sku": "3811",
+    "nombre_listado": "Carro Lavanderia c/bolsa-make",
+    "producto": "Carro de Lavandería con Bolsa Make",
+    "precio": 280000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3811.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/carro-lavanderia-c-bolsa-make-3811"
+  },
+  {
+    "orden": 104,
+    "sku": "4329",
+    "nombre_listado": "Carro Portaelementos-make",
+    "producto": "Carro Portaelementos de Limpieza Make",
+    "precio": 250000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/4329.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/carro-portaelementos-make-4329"
+  },
+  {
+    "orden": 105,
+    "sku": "2587",
+    "nombre_listado": "Cono Vial naranja-Busgran-disc.",
+    "producto": "Busgran Cono Vial Naranja",
+    "precio": 18000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/2587.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/cono-vial-naranja-busgran-2587"
+  },
+  {
+    "orden": 106,
+    "sku": "3619",
+    "nombre_listado": "Carro Multifunción-make",
+    "producto": "Carro Multifunción Institucional Make",
+    "precio": 280000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/3619.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/carro-multifuncion-make-3619"
+  },
+  {
+    "orden": 107,
+    "sku": "3158",
+    "nombre_listado": "Carro Mini 20L.c/prensa-make",
+    "producto": "Make Carro Mini 20L con Prensa",
+    "precio": 100000,
+    "origen_precio": "web Palacio",
+    "imagen": "imagenes/3158.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/carro-mini-20l-c-prensa-m-3158"
+  },
+  {
+    "orden": 108,
+    "sku": "5803",
+    "nombre_listado": "Carro 20L.doble c/prensa-Royco",
+    "producto": "Carro Doble Balde 20L con Prensa Royco",
+    "precio": 130000,
+    "origen_precio": "planilla anterior",
+    "imagen": "imagenes/5803.jpg",
+    "url": "https://www.elpalaciodelalimpieza.com.ar/carro-20l-doble-c-prensa-royco-5803"
+  }
+]
