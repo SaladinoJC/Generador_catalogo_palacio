@@ -1,0 +1,12 @@
+{
+  "productos": 109,
+  "excel_sha256": "166c6de100b1c9aa612f91b844531e9d97c8b4e5932cfc14886e4d7cff15e38f",
+  "excel_sin_cambios": true,
+  "pdfs": [
+    "catalogo.pdf",
+    "catalogo_impresion.pdf",
+    "catalogo_flor.pdf",
+    "catalogo_impresion_flor.pdf"
+  ],
+  "validacion": "Paginas, productos, precios digitales, telefonos y destinos WhatsApp verificados. Impresion sin enlaces. Sin consulta ni cambio de precios."
+}

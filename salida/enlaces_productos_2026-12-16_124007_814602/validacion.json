@@ -1,0 +1,42 @@
+{
+  "fichas_verificadas": [
+    {
+      "sku": "5400",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/p-allen-sh-930-rosa-mosqueta",
+      "titulo_web": "Suave Sh.5L.crema nutricioncoco-proteina"
+    },
+    {
+      "sku": "3807",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/p-allen-sh-960-guarana",
+      "titulo_web": "Suave Acond.5L.crema nutricioncoco-proteina"
+    },
+    {
+      "sku": "122",
+      "url": "https://www.elpalaciodelalimpieza.com.ar/iberia-turbo-facil-360-completo-balde-mop-122",
+      "titulo_web": "Iberia WindomaticlimpiavidriosTodo en uno"
+    }
+  ],
+  "celdas_url_modificadas": 3,
+  "precios_modificados": 0,
+  "pdfs": {
+    "catalogo.pdf": {
+      "paginas": 20,
+      "qr_verificados": 0
+    },
+    "catalogo_impresion.pdf": {
+      "paginas": 20,
+      "qr_verificados": 108
+    },
+    "catalogo_flor.pdf": {
+      "paginas": 20,
+      "qr_verificados": 0
+    },
+    "catalogo_impresion_flor.pdf": {
+      "paginas": 20,
+      "qr_verificados": 108
+    }
+  },
+  "sin_qr": [
+    "Felpudos personalizados"
+  ]
+}

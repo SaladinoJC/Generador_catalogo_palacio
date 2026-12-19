@@ -1,0 +1,30 @@
+{
+  "actualizacion": "D:\\Escritorio\\Instituciones\\Generador_catalogo_palacio\\salida\\precios_web_2026-12-17_125531_431006",
+  "pdfs": [
+    {
+      "archivo": "catalogo.pdf",
+      "paginas": 20,
+      "enlaces_whatsapp": 39,
+      "texto_conservado": true
+    },
+    {
+      "archivo": "catalogo_impresion.pdf",
+      "paginas": 20,
+      "enlaces_whatsapp": 38,
+      "texto_conservado": true
+    },
+    {
+      "archivo": "catalogo_flor.pdf",
+      "paginas": 20,
+      "enlaces_whatsapp": 39,
+      "texto_conservado": true
+    },
+    {
+      "archivo": "catalogo_impresion_flor.pdf",
+      "paginas": 20,
+      "enlaces_whatsapp": 38,
+      "texto_conservado": true
+    }
+  ],
+  "pruebas_correctas": 13
+}

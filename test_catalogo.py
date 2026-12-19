@@ -32,7 +32,7 @@ class CatalogoFinalTests(unittest.TestCase):
         self.assertEqual(secavidrios["sku"], "10999")
         self.assertIn("Secavidrios", secavidrios["name"])
         self.assertEqual(secavidrios["price"], 9500)
-        self.assertEqual(next(p["price"] for p in productos if p["sku"] == "122"), 52000)
+        self.assertEqual(next(p["price"] for p in productos if p["sku"] == "122"), 55000)
         self.assertFalse(any(p["custom"] for p in productos[:-1]))
         personalizado = productos[-1]
         self.assertEqual(personalizado["sku"], "")
@@ -47,7 +47,7 @@ class CatalogoFinalTests(unittest.TestCase):
             with self.subTest(producto=producto["name"]):
                 with Image.open(producto["img"]) as imagen:
                     imagen.verify()
-        sin_ficha = {"5400", "3807", "122", ""}
+        sin_ficha = {""}
         self.assertEqual({p["sku"] for p in productos if p["url"] == catalogo.WEB_URL}, sin_ficha)
         for valor in (None, "", " ", "/"):
             self.assertEqual(catalogo.build_product_url(valor), catalogo.WEB_URL)
@@ -92,6 +92,21 @@ class SincronizacionTests(unittest.TestCase):
 
 
 class VersionImpresionTests(unittest.TestCase):
+    def test_qr_solo_en_impresion_y_con_ficha_individual(self):
+        productos = catalogo.load_products()
+        con_ficha = productos[0]
+        sin_ficha = dict(con_ficha, url=catalogo.WEB_URL)
+        for url in (None, "", catalogo.WEB_URL, catalogo.WEB_URL + "/?utm_source=catalogo"):
+            self.assertIsNone(catalogo.product_qr_url(dict(con_ficha, url=url)))
+        with tempfile.TemporaryDirectory() as directorio:
+            for columnas in (1, 2):
+                for impresion in (False, True):
+                    with self.subTest(columnas=columnas, impresion=impresion), patch.object(catalogo, "COLUMNAS", columnas), patch.object(catalogo, "INCLUIR_PORTADA", False), patch.object(catalogo, "fit_image"), patch.object(catalogo, "load_products", return_value=[con_ficha, sin_ficha, productos[-1]]), patch.object(catalogo, "QrCodeWidget", wraps=catalogo.QrCodeWidget) as qr, contextlib.redirect_stdout(io.StringIO()):
+                        catalogo.generate(print_version=impresion, output=Path(directorio) / "prueba.pdf")
+                        self.assertEqual(qr.call_count, int(impresion))
+                        if impresion:
+                            self.assertEqual(qr.call_args.args[0], con_ficha["url"])
+
     def test_exporta_aparte_sin_precios_ofertas_botones_ni_enlaces(self):
         productos = catalogo.load_products()
         oferta = dict(productos[0], price=52000, old_price=65000, offer=True)
@@ -116,8 +131,12 @@ class VersionImpresionTests(unittest.TestCase):
                     self.assertEqual(digital.read_bytes(), anterior)
                     archivo_impresion = impresion.read_bytes()
                     contenido = sin_imagenes(archivo_impresion)
-                    for prohibido in (b"52.000", b"65.000", b"PRECIO", b"Precios", b"OFERTA", b"Ver en la web", b"TOCA", b"Cotizar por WhatsApp", b"/Subtype /Link"):
+                    for prohibido in (b"52.000", b"65.000", b"PRECIO", b"Precios", b"OFERTA", b"Ver en la web", b"Cotizar por WhatsApp"):
                         self.assertFalse(prohibido in contenido, prohibido.decode())
+                    enlaces = [objeto for objeto in re.findall(rb"(?m)^\d+ \d+ obj\n(.*?)\nendobj", archivo_impresion, re.DOTALL) if b"/Subtype /Link" in objeto]
+                    self.assertTrue(enlaces)
+                    for enlace in enlaces:
+                        self.assertIn(b"https://wa.me/5492234173945?text=", enlace)
                     self.assertIn(b"50%", contenido)
                     self.assertIn(b"Felpudos personalizados", contenido)
                     catalogo.generate()

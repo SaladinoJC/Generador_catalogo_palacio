@@ -6,6 +6,9 @@ from reportlab.lib.colors import HexColor, white
 from reportlab.lib.utils import ImageReader
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
+from reportlab.graphics import renderPDF
+from reportlab.graphics.shapes import Drawing
+from reportlab.graphics.barcode.qr import QrCodeWidget
 from xml.sax.saxutils import escape
 from PIL import Image
 from datetime import datetime
@@ -27,6 +30,8 @@ INSTAGRAM_USER = "@palaciodelalimpieza"
 INSTAGRAM_URL = "https://www.instagram.com/palaciodelalimpieza"
 WHATSAPP_NUMERO = "5492234173945"
 WHATSAPP_DISPLAY = "(223) 417-3945"
+CONTACTO_PALACIO = (WHATSAPP_NUMERO, WHATSAPP_DISPLAY)
+CONTACTO_FLOR = ("5492236710324", "2236 71-0324")
 WHATSAPP_TEXTO_GENERAL = "¡Hola! Quisiera hacer una consulta sobre el catálogo de productos."
 
 # ==============================================================================
@@ -50,6 +55,12 @@ CAMIONETA_IMG = BASE / "camioneta.jpg"
 PORTADA_CACHE = BASE / "salida" / "_portada_compuesta.png"
 SALIDA = BASE / "salida" / "catalogo.pdf"
 SALIDA_IMPRESION = BASE / "salida" / "catalogo_impresion.pdf"
+VARIANTES = (
+    ("catalogo.pdf", False, False),
+    ("catalogo_impresion.pdf", True, False),
+    ("catalogo_flor.pdf", False, True),
+    ("catalogo_impresion_flor.pdf", True, True),
+)
 
 # Verde extraído directamente de los píxeles del logo.jpg para coincidencia 100% exacta
 GREEN = HexColor("#146B41")
@@ -74,6 +85,34 @@ def money(value):
     except (TypeError, ValueError):
         return str(value or "")
     return "$ " + f"{n:,.0f}".replace(",", ".")
+
+
+def product_qr_url(product):
+    """Omite enlaces ausentes o al inicio; usa la ficha guardada en el Excel."""
+    url = product.get("url")
+    if not url:
+        return None
+    parsed = urllib.parse.urlsplit(url)
+    official = urllib.parse.urlsplit(WEB_URL)
+    if parsed.hostname != official.hostname or parsed.path.rstrip("/") == "":
+        return None
+    return url
+
+
+def draw_product_qr(c, product, x, y, size=72):
+    url = product_qr_url(product)
+    if not url:
+        return
+    # Código vectorial negro con margen blanco de cuatro módulos incluido.
+    qr = QrCodeWidget(url, barLevel="M", barBorder=4)
+    left, bottom, right, top = qr.getBounds()
+    drawing = Drawing(size, size, transform=[size / (right - left), 0, 0,
+                                           size / (top - bottom), 0, 0])
+    drawing.add(qr)
+    renderPDF.draw(drawing, c, x, y)
+    c.setFillColor(MID)
+    c.setFont("Helvetica", 6.5)
+    c.drawCentredString(x + size / 2, y - 7, "Ver producto en la web")
 
 
 def get_mes_actual():
@@ -325,7 +364,8 @@ def draw_diagonal_offer_ribbon(c, card_x, card_y, card_w, card_h, offset=24, ban
     c.restoreState()
 
 
-def draw_header(c, page_no, total_pages=1, print_version=False):
+def draw_header(c, page_no, total_pages=1, print_version=False, contact=CONTACTO_PALACIO):
+    whatsapp_numero, whatsapp_display = contact
     header_h = 96
     c.setFillColor(GREEN)
     c.rect(0, H - header_h, W, header_h, fill=1, stroke=0)
@@ -357,11 +397,7 @@ def draw_header(c, page_no, total_pages=1, print_version=False):
     c.drawRightString(W - 20, H - 46, vigencia)
 
     # Botón de WhatsApp muy visible y llamativo en la cabecera
-    if WHATSAPP_NUMERO:
-        if print_version:
-            c.setFont("Helvetica-Bold", 9)
-            c.drawRightString(W - 20, H - 74, f"WhatsApp: {WHATSAPP_DISPLAY}")
-            return
+    if whatsapp_numero:
         wa_h_w = 175
         wa_h_h = 24
         wa_h_x = W - 20 - wa_h_w
@@ -372,13 +408,14 @@ def draw_header(c, page_no, total_pages=1, print_version=False):
 
         c.setFillColor(GREEN)
         c.setFont("Helvetica-Bold", 7.8)
-        c.drawCentredString(wa_h_x + wa_h_w / 2, wa_h_y + 7.5, f"TOCA AQUÍ: WhatsApp {WHATSAPP_DISPLAY}")
+        c.drawCentredString(wa_h_x + wa_h_w / 2, wa_h_y + 7.5, f"TOCA AQUÍ: WhatsApp {whatsapp_display}")
 
-        wa_top_url = f"https://wa.me/{WHATSAPP_NUMERO}?text={urllib.parse.quote(WHATSAPP_TEXTO_GENERAL)}"
+        wa_top_url = f"https://wa.me/{whatsapp_numero}?text={urllib.parse.quote(WHATSAPP_TEXTO_GENERAL)}"
         link_url_new_tab(c, wa_top_url, (wa_h_x, wa_h_y, wa_h_x + wa_h_w, wa_h_y + wa_h_h))
 
 
-def draw_footer(c, print_version=False):
+def draw_footer(c, print_version=False, contact=CONTACTO_PALACIO):
+    whatsapp_numero, whatsapp_display = contact
     footer_h = 26
     c.setFillColor(GREEN)
     c.rect(0, 0, W, footer_h, fill=1, stroke=0)
@@ -404,13 +441,13 @@ def draw_footer(c, print_version=False):
     link_url_new_tab(c, INSTAGRAM_URL, (ig_x, 2, ig_x + ig_w, footer_h), print_version)
 
     # Enlace a Pedidos por WhatsApp
-    if WHATSAPP_NUMERO:
+    if whatsapp_numero:
         c.setFont("Helvetica-Bold", 7.5)
-        wa_display = f"WhatsApp: {WHATSAPP_DISPLAY}" if print_version else f"Toca para WhatsApp: {WHATSAPP_DISPLAY}"
+        wa_display = f"Toca aquí: WhatsApp {whatsapp_display}" if print_version else f"Toca para WhatsApp: {whatsapp_display}"
         c.drawRightString(W - 20, 9, wa_display)
         wa_w = c.stringWidth(wa_display, "Helvetica-Bold", 7.5)
-        wa_url = f"https://wa.me/{WHATSAPP_NUMERO}?text={urllib.parse.quote(WHATSAPP_TEXTO_GENERAL)}"
-        link_url_new_tab(c, wa_url, (W - 20 - wa_w, 2, W - 20, footer_h), print_version)
+        wa_url = f"https://wa.me/{whatsapp_numero}?text={urllib.parse.quote(WHATSAPP_TEXTO_GENERAL)}"
+        link_url_new_tab(c, wa_url, (W - 20 - wa_w, 2, W - 20, footer_h))
     else:
         c.setFont("Helvetica", 7.5)
         c.drawRightString(W - 20, 9, "Consultanos en el local" if print_version else "Precios expresados en pesos argentinos")
@@ -515,13 +552,17 @@ def draw_card_grid(c, p, x, y, w, h, print_version=False):
     ty -= 3
     c.setFillColor(HexColor("#4A6055"))
     c.setFont("Helvetica", 8.2)
-    max_desc_lines = max(2, int((ty - (footer_bar_y + 6)) / 10.5))
+    has_qr = print_version and product_qr_url(p) is not None
+    desc_leading = 9 if has_qr else 10.5
+    desc_bottom = y + 91 if has_qr else footer_bar_y + 6
+    max_desc_lines = max(2, int((ty - desc_bottom) / desc_leading) + (1 if has_qr else 0))
     desc_lines = wrapped_lines(p["desc"], 28, max_desc_lines)
     for line in desc_lines:
         c.drawString(tx, ty, line)
-        ty -= 10.5
+        ty -= desc_leading
 
     if print_version:
+        draw_product_qr(c, p, tx + (right_edge - tx - 72) / 2, y + 17)
         return
 
     # Línea divisoria horizontal sobre el pie
@@ -666,11 +707,13 @@ def draw_card_horizontal(c, p, x, y, w, h, print_version=False):
     c.setFillColor(MID)
     c.setFont("Helvetica", 8.2)
     max_desc_lines = max(1, int((ty - (y + 18)) / 11) + 1) if print_version else 4
-    for line in wrapped_lines(p["desc"], 58, max_desc_lines):
+    desc_width = 36 if print_version and product_qr_url(p) else 58
+    for line in wrapped_lines(p["desc"], desc_width, max_desc_lines):
         c.drawString(tx, ty, line)
         ty -= 11
 
     if print_version:
+        draw_product_qr(c, p, x + w - 90, y + 22)
         return
 
     if p.get("old_price"):
@@ -735,8 +778,9 @@ def draw_card_horizontal(c, p, x, y, w, h, print_version=False):
     link_url_new_tab(c, product_target_url, (btn_x, btn_y, btn_x + btn_w, btn_y + btn_h))
 
 
-def draw_custom_product(c, p, print_version=False):
+def draw_custom_product(c, p, print_version=False, contact=CONTACTO_PALACIO):
     """Ficha independiente para productos a medida, sin SKU ni precio fijo."""
+    whatsapp_numero, _ = contact
     x, y, w, h = 20, 48, W - 40, H - 156
     c.setFillColor(white)
     c.setStrokeColor(LINE)
@@ -781,12 +825,12 @@ def draw_custom_product(c, p, print_version=False):
         return
 
     buttons = [("Ver en la web >", p["url"] or WEB_URL, 158)]
-    if WHATSAPP_NUMERO:
+    if whatsapp_numero:
         message = (
             "¡Hola! Quisiera cotizar un felpudo personalizado. "
             "Les paso las medidas, si lo quiero con borde o sin borde y mi logo vectorizado en Corel o SVG."
         )
-        buttons.insert(0, ("Cotizar por WhatsApp >", f"https://wa.me/{WHATSAPP_NUMERO}?text={urllib.parse.quote(message)}", w - 218))
+        buttons.insert(0, ("Cotizar por WhatsApp >", f"https://wa.me/{whatsapp_numero}?text={urllib.parse.quote(message)}", w - 218))
     bx = x + 20
     for label, url, bw in buttons:
         c.setFillColor(GREEN)
@@ -917,8 +961,13 @@ def draw_cover(c, print_version=False):
         c.drawCentredString(W / 2, 55, f"* {DISCLAIMER_PORTADA} *")
 
 
-def generate(print_version=False, output=None):
-    output = Path(output) if output is not None else (SALIDA_IMPRESION if print_version else SALIDA)
+def generate(print_version=False, output=None, flor=False):
+    contact = CONTACTO_FLOR if flor else CONTACTO_PALACIO
+    if flor:
+        default_output = BASE / "salida" / ("catalogo_impresion_flor.pdf" if print_version else "catalogo_flor.pdf")
+    else:
+        default_output = SALIDA_IMPRESION if print_version else SALIDA
+    output = Path(output) if output is not None else default_output
     products = load_products()
     if not products:
         raise RuntimeError("No hay productos con Mostrar = SI.")
@@ -947,7 +996,7 @@ def generate(print_version=False, output=None):
     try:
         output.parent.mkdir(parents=True, exist_ok=True)
         c = canvas.Canvas(str(output), pagesize=A4)
-        c.setTitle(f"Catálogo {NOMBRE_COMERCIO}" + (" - Para imprimir" if print_version else ""))
+        c.setTitle(f"Catálogo {NOMBRE_COMERCIO}" + (" - Florencia" if flor else "") + (" - Para imprimir" if print_version else ""))
 
         # Portada institucional inicial
         if INCLUIR_PORTADA:
@@ -956,10 +1005,10 @@ def generate(print_version=False, output=None):
 
         page_no = 1
         for batch in batches:
-            draw_header(c, page_no, product_pages, print_version)
+            draw_header(c, page_no, product_pages, print_version, contact)
 
             if batch[0].get("custom"):
-                draw_custom_product(c, batch[0], print_version)
+                draw_custom_product(c, batch[0], print_version, contact)
             elif COLUMNAS == 2:
                 for i, p in enumerate(batch):
                     row = i // 2
@@ -974,7 +1023,7 @@ def generate(print_version=False, output=None):
                     draw_card_horizontal(c, p, 26, y, card_w, card_h, print_version)
                     y_top = y - gap
 
-            draw_footer(c, print_version)
+            draw_footer(c, print_version, contact)
             c.showPage()
             page_no += 1
 
@@ -998,9 +1047,15 @@ def generate(print_version=False, output=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generador de catálogos de El Palacio de la Limpieza")
     parser.add_argument("--imprimir", action="store_true", help="Generar un PDF aparte, sin precios ni botones, para imprimir en el local")
+    parser.add_argument("--flor", action="store_true", help="Generar solo las versiones con el WhatsApp de Florencia")
     args = parser.parse_args()
     try:
-        generate(print_version=args.imprimir)
+        for filename, print_version, flor in VARIANTES:
+            if args.imprimir and not print_version:
+                continue
+            if args.flor and not flor:
+                continue
+            generate(print_version=print_version, output=BASE / "salida" / filename, flor=flor)
     except PermissionError as pe:
         print("\n" + "=" * 65)
         print("AVISO: ARCHIVO PDF BLOQUEADO")

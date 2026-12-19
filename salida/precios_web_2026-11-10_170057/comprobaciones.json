@@ -1,0 +1,17 @@
+{
+  "productos_verificados": 108,
+  "precios_modificados": 2,
+  "celdas_modificadas": [
+    "D42",
+    "J42",
+    "K42",
+    "D64",
+    "J64",
+    "K64"
+  ],
+  "solo_precios_y_ofertas_modificados": true,
+  "paginas_pdf": 20,
+  "precios_comprobados_en_pdf": 108,
+  "ofertas_actuales": 0,
+  "pendientes": []
+}

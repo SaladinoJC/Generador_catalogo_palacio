@@ -1,0 +1,33 @@
+{
+  "productos": 109,
+  "sin_qr": [
+    {
+      "sku": "5400",
+      "producto": "Suave Shampoo Nutrición Coco 5L"
+    },
+    {
+      "sku": "3807",
+      "producto": "Suave Acondicionador Nutrición Coco 5L"
+    },
+    {
+      "sku": "122",
+      "producto": "Iberia WindoMatic Limpiavidrios"
+    },
+    {
+      "sku": "",
+      "producto": "Felpudos personalizados"
+    }
+  ],
+  "pdfs": {
+    "catalogo_impresion.pdf": {
+      "paginas": 20,
+      "qr_decodificados": 105
+    },
+    "catalogo_impresion_flor.pdf": {
+      "paginas": 20,
+      "qr_decodificados": 105
+    }
+  },
+  "excel_sin_cambios": true,
+  "digitales_sin_cambios": true
+}

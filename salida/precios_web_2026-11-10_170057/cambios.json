@@ -1,0 +1,56 @@
+[
+  {
+    "fila": 42,
+    "sku": "103",
+    "producto": "Mr Músculo Limpia Horno Aerosol",
+    "precio_anterior": 9000,
+    "url": "https://www.elpalaciodelalimpieza.com.ar/mister-musculo-horno-aero-400cc-103",
+    "consultado": "2026-11-10T17:01:10",
+    "precio_web": 9500.0,
+    "precio_regular": null,
+    "nombre_web": "Mister Musculo Limpia Hornos Aero 360cc",
+    "sku_web": "103",
+    "fuente": "https://www.elpalaciodelalimpieza.com.ar/mister-musculo-horno-aero-400cc-103?revision_precios=20261110170057",
+    "campos_modificados": {
+      "Precio": {
+        "anterior": 9000,
+        "nuevo": 9500.0
+      },
+      "Oferta": {
+        "anterior": "SI",
+        "nuevo": null
+      },
+      "PrecioAnterior": {
+        "anterior": 9500,
+        "nuevo": null
+      }
+    }
+  },
+  {
+    "fila": 64,
+    "sku": "2111",
+    "producto": "Vivere Suavizante Clásico Doypack 3L",
+    "precio_anterior": 10900,
+    "url": "https://www.elpalaciodelalimpieza.com.ar/vivere-3l-clasico-d-pack-2111",
+    "consultado": "2026-11-10T17:01:15",
+    "precio_web": 12000.0,
+    "precio_regular": null,
+    "nombre_web": "Vivere 3L.Clasico-d-pack",
+    "sku_web": "2111",
+    "fuente": "https://www.elpalaciodelalimpieza.com.ar/vivere-3l-clasico-d-pack-2111?revision_precios=20261110170057",
+    "campos_modificados": {
+      "Precio": {
+        "anterior": 10900,
+        "nuevo": 12000.0
+      },
+      "Oferta": {
+        "anterior": "SI",
+        "nuevo": null
+      },
+      "PrecioAnterior": {
+        "anterior": 12000,
+        "nuevo": null
+      }
+    }
+  }
+]
